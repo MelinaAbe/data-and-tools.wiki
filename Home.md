@@ -8,4 +8,4 @@ A few interesting pages:
 
 
 Cool Projects:
-- [Google AI](https://ai.google/sustainability/)
+- [Google AI Sustainability](https://ai.google/sustainability/)
