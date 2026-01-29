@@ -9,3 +9,9 @@ A few interesting pages:
 
 Cool Projects:
 - [Google AI Sustainability](https://ai.google/sustainability/)
+
+
+Here are a few fun gimmicks:
+- [Biodiversity Dashboard Switzerland](https://static.wsl.ch/biodiv_board/)
+- [Swiss FlorID (Photo > Species Name)](https://florid.ch/)
+- [BirdNET - AI bird sound recognition](https://birdnet.cornell.edu/)
