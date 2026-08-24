@@ -12,6 +12,7 @@ Cool Projects:
 
 
 Here are a few fun gimmicks:
+- [Copernicus Interactive Climate Atlas](https://atlas.climate.copernicus.eu/atlas)
 - [Biodiversity Dashboard Switzerland](https://static.wsl.ch/biodiv_board/)
 - [Swiss FlorID (Photo > Species Name)](https://florid.ch/)
 - [BirdNET - AI bird sound recognition](https://birdnet.cornell.edu/)
